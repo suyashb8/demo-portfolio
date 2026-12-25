@@ -1,0 +1,3 @@
+The favicon is an inline SVG inside index.html (search for rel="icon").
+To use your own logo: save it as assets/favicon.png and change that line to:
+<link rel="icon" href="assets/favicon.png">

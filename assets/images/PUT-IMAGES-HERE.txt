@@ -1,0 +1,4 @@
+Put your images here:
+- Project covers (e.g. brew-co.jpg), then set image: "assets/images/brew-co.jpg" in js/data.js
+- Your photo (optional), then set about.photo in js/data.js
+- og-image.png (1200x630) for link previews on WhatsApp/LinkedIn
